@@ -1,0 +1,6 @@
+flask
+numpy
+scipy
+mido
+pydub
+yt-dlp
